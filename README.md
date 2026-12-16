@@ -10,7 +10,7 @@ A short presentation, a live demo and a browser game, made for a group session i
 | `demo/` | Jupyter notebook: a Google Trends CSV is cleaned with pandas, saved to PostgreSQL, queried safely with parameters, changed (a column is removed) and shown as a chart |
 | `game/` | *The Grimoire Recipe*: a browser quiz where players put code cards in the right order and avoid "poison" cards, to check the group's SQLAlchemy skills |
 
-▶️ **Play the game:** open `game/index.html` in a browser, or use the GitHub Pages link.
+▶️ **Play the game:** `[open](https://wuna5jak.github.io/sqlalchemy-grimoire/)` in a browser, or use the GitHub Pages link.
 
 ## Languages and tools
 
